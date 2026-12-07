@@ -25,6 +25,14 @@ Internet access is required for the initial image builds. Allow substantial
 free disk space for container layers and content; the Office image and routing
 imports are especially large. Routing memory depends on the chosen OSM region.
 
+## Installation video
+
+[Watch Library - Install on x86](https://librarydepository.com/videos.html#walkthrough-install-x86)
+on Library Depository, or [download the MP4](videos/Library%20-%20Install%20on%20x86.mp4)
+from this repository. GitHub cannot preview the large video directly. The
+walkthrough demonstrates x86 installation; follow this guide for current
+options and the architecture requirements above.
+
 ## Install
 
 Copy this complete checkout to the target machine and run from that copy:

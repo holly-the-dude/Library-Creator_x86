@@ -75,11 +75,13 @@ Also see the [bootstrap reference](bootstrap.md), [change log](ChangeLog.md),
 
 Watch the x86 installation walkthrough on Library Depository, or download the
 MP4 from this repository. GitHub cannot preview the large video directly.
+The player page links back to GitHub and the full video list. On GitHub,
+Ctrl-click (Windows/Linux) or Command-click (macOS) opens it in a new tab.
 Follow the [installation guide](docs/INSTALL.md) for the current setup options.
 
 | Topic | Video | Watch video |
 | --- | --- | --- |
-| x86 installation | [Library - Install on x86](docs/videos/Library%20-%20Install%20on%20x86.mp4) | [Watch video](https://librarydepository.com/videos.html#walkthrough-install-x86) |
+| x86 installation | [Library - Install on x86](docs/videos/Library%20-%20Install%20on%20x86.mp4) | <a href="https://librarydepository.com/watch-install-x86.html" target="_blank" rel="noopener noreferrer">Watch video</a> |
 
 ## Install this Debian version
 

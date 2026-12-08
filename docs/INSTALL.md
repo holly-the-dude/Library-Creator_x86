@@ -27,7 +27,7 @@ imports are especially large. Routing memory depends on the chosen OSM region.
 
 ## Installation video
 
-[Watch Library - Install on x86](https://librarydepository.com/videos.html#walkthrough-install-x86)
+<a href="https://librarydepository.com/watch-install-x86.html" target="_blank" rel="noopener noreferrer">Watch Library - Install on x86</a>
 on Library Depository, or [download the MP4](videos/Library%20-%20Install%20on%20x86.mp4)
 from this repository. GitHub cannot preview the large video directly. The
 walkthrough demonstrates x86 installation; follow this guide for current
